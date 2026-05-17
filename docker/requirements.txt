@@ -1,0 +1,11 @@
+numpy<2
+scipy
+pandas
+matplotlib
+opencv-python
+ipython
+jupyterlab
+tqdm
+rich
+pyyaml
+setuptools==70.3.0
